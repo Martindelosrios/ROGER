@@ -6,7 +6,8 @@ For more details about the training and calibration of ROGER please read https:/
 The R library for the ROGER method is **no longer manteined**. We now move to a new python version that can be found at 
 https://github.com/Martindelosrios/pyROGER
 
-![WARNING](https://img.shields.io/badge/WARNING-The_R_library_for_the_ROGER_method_is_no_longer_maintained._Please_use_the_new_Python_version_at_https://github.com/Martindelosrios/pyROGER-red?style=flat-square)
+[![⚠️ ROGER R Library Deprecated](https://img.shields.io/badge/ROGER_R_Library-No_longer_maintained-red?style=flat-square)](https://github.com/Martindelosrios/ROGER)
+[![🟢 New Version: pyROGER](https://img.shields.io/badge/New_Version-pyROGER-green?style=flat-square)](https://github.com/Martindelosrios/pyROGER)
 
 # Prerequisites
 
