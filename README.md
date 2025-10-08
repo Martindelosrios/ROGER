@@ -2,6 +2,12 @@
 
 For more details about the training and calibration of ROGER please read https://arxiv.org/abs/2010.11959v1
 
+------------------------------------------   -----------------------------------------------------
+The R library for the ROGER method is **no longer manteined**. We now move to a new python version that can be found at 
+https://github.com/Martindelosrios/pyROGER
+
+![WARNING](https://img.shields.io/badge/WARNING-The_R_library_for_the_ROGER_method_is_no_longer_maintained._Please_use_the_new_Python_version_at_https://github.com/Martindelosrios/pyROGER-red?style=flat-square)
+
 # Prerequisites
 
 This software make an extensive usage of the following packages that must be installed: ```caret, randomForest, kernlab```
